@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main(){
+
+    //which of the following invalid in c?
+
+    int a=1; 
+    int b = a; 
+    int v = 3*3; 
+    // char dt = ‘21 dec 2020’;  #wrong initialization char consist only one character value.
+
+     return 0;
+
+}
